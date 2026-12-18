@@ -8,7 +8,7 @@ service cloud.firestore {
     function isAdmin() {
       return request.auth != null && (
         request.auth.token.get('admin', false) == true ||
-        request.auth.token.email.lower() == "teacher@example.com");
+        request.auth.token.email.lower() == "adminkkcampus@gmail.com");
     }
     // Access end date set by the teacher (Admin panel). No date set means no end.
     function notExpired() {
